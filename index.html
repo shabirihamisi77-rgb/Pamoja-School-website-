@@ -1,0 +1,2050 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- 9. Strong SEO and Local Search Optimisation -->
+  <title>Pamoja Nursery & Primary School | Mbezi St, Dar es Salaam</title>
+  <meta name="description" content="Pamoja Nursery & Primary School located at Mbezi St, Dar es Salaam, Tanzania. Bilingual Nursery and Primary education (Baby Class to Standard VII), admissions, gallery, news, and Parent & Student Portal." />
+  <meta name="keywords" content="Pamoja Nursery Primary School, Dar es Salaam schools, Mbezi primary school, parent portal Tanzania, bilingual school Dar es Salaam" />
+  <meta name="author" content="Pamoja Nursery & Primary School" />
+  <meta property="og:title" content="Pamoja Nursery & Primary School — Dar es Salaam" />
+  <meta property="og:description" content="Empowering young minds with quality Nursery & Primary education in Mbezi St, Dar es Salaam." />
+  <meta property="og:type" content="website" />
+
+  <!-- Structured JSON-LD Schema for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "School",
+    "name": "Pamoja Nursery & Primary School",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Mbezi St",
+      "addressLocality": "Dar es Salaam",
+      "addressCountry": "TZ"
+    },
+    "hasMap": "https://maps.app.goo.gl/soHzEZ5YV8qzpSUx6",
+    "openingHours": "Mo-Fr 07:30-16:00"
+  }
+  </script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#081526',
+              900: '#0f2442',
+              800: '#173866',
+              700: '#1e4d8c',
+              50: '#eff5fc'
+            },
+            amber: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706'
+            },
+            cream: '#faf8f5'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    /* 2. ADA Accessibility Modes */
+    body.a11y-large-text { font-size: 114% !important; }
+    body.a11y-large-text h1 { font-size: 2.85rem !important; }
+    body.a11y-high-contrast { filter: contrast(1.22) saturate(1.1); }
+    body.a11y-high-contrast .border { border-color: #0f2442 !important; }
+    body.a11y-underline-links a,
+    body.a11y-underline-links button.link-style {
+      text-decoration: underline !important;
+      text-underline-offset: 3px;
+    }
+    body.a11y-reading-spacing,
+    body.a11y-reading-spacing p,
+    body.a11y-reading-spacing li,
+    body.a11y-reading-spacing td,
+    body.a11y-reading-spacing th {
+      letter-spacing: 0.035em !important;
+      line-height: 1.8 !important;
+    }
+
+    .fade-in { animation: fadeIn 0.2s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #0f2442; }
+
+    /* Print styling for Report Card & Payment Receipt */
+    @media print {
+      body * { visibility: hidden; }
+      #printableArea, #printableArea * { visibility: visible; }
+      #printableArea {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 24px;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-slate-800 antialiased min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- Top Utility Bar (Shared across Website & Portal) -->
+  <div class="bg-navy-950 text-white text-xs py-2 px-4 border-b border-navy-800 no-print">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <a href="https://maps.app.goo.gl/soHzEZ5YV8qzpSUx6" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-amber-400"></i>
+          <span>Mbezi St, Dar es Salaam</span>
+        </a>
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-slate-300">
+          <i class="fa-regular fa-clock text-amber-400"></i>
+          <span data-i18n="top_hours">Mon - Fri: 7:30 AM - 4:00 PM</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- 2. ADA Accessibility Toolbar Button -->
+        <button type="button" onclick="openA11yModal()" class="inline-flex items-center gap-1.5 bg-navy-800 hover:bg-navy-700 border border-blue-400/30 px-2.5 py-1 rounded-full transition font-semibold" aria-label="Accessibility Toolbar">
+          <i class="fa-solid fa-universal-access text-amber-400"></i>
+          <span data-i18n="a11y_btn">Accessibility</span>
+        </button>
+
+        <!-- Live Bilingual Toggle SW | EN (Persisted in localStorage) -->
+        <div class="inline-flex items-center bg-navy-800 rounded-full p-0.5 border border-blue-400/30" role="group" aria-label="Language Switcher">
+          <button type="button" onclick="setLanguage('en')" class="lang-en-btn px-2.5 py-0.5 rounded-full font-bold transition bg-amber-500 text-navy-950">EN</button>
+          <button type="button" onclick="setLanguage('sw')" class="lang-sw-btn px-2.5 py-0.5 rounded-full font-bold transition text-white hover:text-amber-300">SW</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 1. MAIN SCHOOL WEBSITE MODE ==================== -->
+  <div id="mainWebsiteMode" class="flex-1 flex flex-col">
+    <!-- 3. Intuitive Sticky Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+        <!-- Brand -->
+        <button type="button" onclick="switchMode('website', 'home')" class="flex items-center gap-3 text-left group">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shadow group-hover:scale-105 transition">
+            <i class="fa-solid fa-graduation-cap text-lg sm:text-xl"></i>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-base sm:text-lg font-extrabold text-navy-900 tracking-tight">PAMOJA</span>
+            <span class="block text-[11px] font-bold text-amber-600 uppercase tracking-wider" data-i18n="brand_sub">Nursery & Primary School</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700" aria-label="Primary Navigation">
+          <a href="#home" class="hover:text-navy-800 transition" data-i18n="nav_home">Home</a>
+          <a href="#academics" class="hover:text-navy-800 transition" data-i18n="nav_academics">Academics</a>
+          <a href="#admissions" class="hover:text-navy-800 transition" data-i18n="nav_admissions">Admissions</a>
+          <a href="#calendar" class="hover:text-navy-800 transition" data-i18n="nav_calendar">Calendar</a>
+          <a href="#gallery" class="hover:text-navy-800 transition" data-i18n="nav_gallery">Gallery</a>
+          <a href="#news" class="hover:text-navy-800 transition" data-i18n="nav_news">News</a>
+          <a href="#payments" class="hover:text-navy-800 transition" data-i18n="nav_payments">Payments</a>
+        </nav>
+
+        <!-- Portal Switch + Mobile Menu Button -->
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="openPortalMode()" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2 rounded-xl shadow transition">
+            <i class="fa-solid fa-user-graduate text-amber-400"></i>
+            <span data-i18n="btn_parent_portal">Parent Portal</span>
+          </button>
+          <button type="button" id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 transition" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-lg">
+        <a href="#home" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_home">Home</a>
+        <a href="#academics" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_academics">Academics</a>
+        <a href="#admissions" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_admissions">Admissions</a>
+        <a href="#calendar" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_calendar">Calendar</a>
+        <a href="#gallery" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_gallery">Gallery</a>
+        <a href="#news" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_news">News</a>
+        <a href="#payments" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-slate-100 font-semibold text-sm" data-i18n="nav_payments">Payments</a>
+        <button type="button" onclick="closeMobileMenu(); openPortalMode();" class="w-full mt-2 flex items-center justify-center gap-2 bg-amber-500 text-navy-950 font-bold py-2.5 rounded-xl text-sm">
+          <i class="fa-solid fa-user-graduate"></i>
+          <span data-i18n="btn_parent_portal">Parent Portal</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+          <div class="space-y-5 text-center lg:text-left">
+            <span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-amber-300 text-xs font-bold px-3.5 py-1.5 rounded-full">
+              <i class="fa-solid fa-star"></i>
+              <span data-i18n="hero_badge">Admissions Open 2027 • Mbezi St, Dar es Salaam</span>
+            </span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight" data-i18n="hero_title">
+              Empowering Young Minds for a Brighter Tomorrow
+            </h1>
+            <p class="text-blue-100 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed" data-i18n="hero_desc">
+              Providing an inclusive, safe, and inspiring Nursery & Primary education where every child builds strong academic foundations, confidence, and lifelong character.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1">
+              <a href="#admissions" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold px-6 py-3 rounded-xl shadow-lg transition">
+                <span data-i18n="hero_cta_apply">Apply Online Now</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <button type="button" onclick="openPortalMode()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-6 py-3 rounded-xl transition">
+                <i class="fa-solid fa-right-to-bracket text-amber-400"></i>
+                <span data-i18n="btn_parent_portal">Parent Portal</span>
+              </button>
+            </div>
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-5 pt-2 text-xs text-blue-100">
+              <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-circle text-amber-400"></i> <span data-i18n="hero_feat1">ADA Accessible</span></span>
+              <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-circle text-amber-400"></i> <span data-i18n="hero_feat2">Baby Class – Std VII</span></span>
+              <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-circle text-amber-400"></i> <span data-i18n="hero_feat3">Bilingual (EN / SW)</span></span>
+            </div>
+          </div>
+
+          <!-- Student Learning Image Card -->
+          <div class="relative">
+            <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white/15 bg-navy-800">
+              <img
+                src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1000&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x520/173866/fbbf24?text=Pamoja+Students+Learning';"
+                alt="Students learning together at Pamoja Nursery & Primary School"
+                class="w-full h-64 sm:h-88 object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academics Section -->
+      <section id="academics" class="py-14 sm:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-amber-600 font-bold text-xs uppercase tracking-wider" data-i18n="acad_eyebrow">Our Programs</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1" data-i18n="acad_title">Quality Education at Every Stage</h2>
+          <p class="text-slate-600 text-sm mt-2" data-i18n="acad_desc">Structured learning pathways designed to nurture curiosity, literacy, numeracy, and creativity.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-blue-100 text-navy-800 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-shapes"></i></div>
+            <h3 class="font-bold text-lg text-navy-900" data-i18n="prog1_title">Nursery & Baby Class</h3>
+            <p class="text-sm text-slate-600 mt-2" data-i18n="prog1_desc">Play-based learning, phonics, early numeracy, and social skills in a caring environment.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-book-open-reader"></i></div>
+            <h3 class="font-bold text-lg text-navy-900" data-i18n="prog2_title">Lower Primary (Std I – III)</h3>
+            <p class="text-sm text-slate-600 mt-2" data-i18n="prog2_desc">Strong reading, writing, mathematics, Kiswahili, English, and creative arts foundations.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-flask"></i></div>
+            <h3 class="font-bold text-lg text-navy-900" data-i18n="prog3_title">Upper Primary (Std IV – VII)</h3>
+            <p class="text-sm text-slate-600 mt-2" data-i18n="prog3_desc">Science, ICT, leadership, sports, and comprehensive national exam preparation.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Filterable Events Calendar -->
+      <section id="calendar" class="py-14 sm:py-18 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-amber-600 font-bold text-xs uppercase tracking-wider" data-i18n="cal_eyebrow">School Calendar</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1" data-i18n="cal_title">Upcoming Events & Activities</h2>
+            </div>
+            <div class="flex flex-wrap gap-2" id="eventFilters">
+              <button type="button" onclick="filterEvents('all')" class="event-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition" data-filter="all" data-i18n="filter_all">All</button>
+              <button type="button" onclick="filterEvents('academic')" class="event-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-filter="academic" data-i18n="filter_academic">Academic</button>
+              <button type="button" onclick="filterEvents('sports')" class="event-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-filter="sports" data-i18n="filter_sports">Sports</button>
+              <button type="button" onclick="filterEvents('parents')" class="event-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-filter="parents" data-i18n="filter_parents">Parents</button>
+            </div>
+          </div>
+
+          <div id="eventsGrid" class="grid md:grid-cols-3 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- 7. Student Media Gallery with Lightbox -->
+      <section id="gallery" class="py-14 sm:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-amber-600 font-bold text-xs uppercase tracking-wider" data-i18n="gal_eyebrow">Student Media Gallery</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1" data-i18n="gal_title">Life at Pamoja School</h2>
+          <p class="text-slate-600 text-sm mt-2" data-i18n="gal_desc">Click any photo to open the lightbox viewer.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <button type="button" onclick="openLightbox('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80', 'cap_1')" class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 h-56 text-left">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/173866/ffffff?text=Classroom+Learning';" alt="Classroom learning" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-sm" data-i18n="cap_1">Interactive Classroom Learning</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openLightbox('https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80', 'cap_2')" class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 h-56 text-left">
+            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/f59e0b/081526?text=Science+Discovery';" alt="Science discovery" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-sm" data-i18n="cap_2">Science & Discovery Lab</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openLightbox('https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1200&q=80', 'cap_3')" class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 h-56 text-left">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/173866/fbbf24?text=Arts+and+Culture';" alt="Arts and culture" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-sm" data-i18n="cap_3">Arts, Music & Culture</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openLightbox('https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=1200&q=80', 'cap_4')" class="group relative rounded-2xl overflow-hidden shadow-sm border border-slate-200 h-56 text-left">
+            <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=700&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/0f2442/ffffff?text=Sports+Day';" alt="Sports day" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end p-4">
+              <span class="text-white font-semibold text-sm" data-i18n="cap_4">Sports & Teamwork Day</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. Online Admissions & 11. Fees / Donations Section -->
+      <section id="admissions" class="py-14 sm:py-18 bg-navy-50 border-y border-blue-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8">
+          <!-- 5. Online Admissions Form -->
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+            <span class="text-amber-600 font-bold text-xs uppercase tracking-wider" data-i18n="adm_eyebrow">Admissions 2027</span>
+            <h2 class="text-2xl font-extrabold text-navy-900 mt-1" data-i18n="adm_title">Online Enrollment Form</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 mb-5" data-i18n="adm_desc">Apply for Baby Class up to Standard VII. Instant confirmation below.</p>
+
+            <form id="enrollmentForm" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="studentName" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_student_name">Student Full Name</label>
+                  <input id="studentName" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" placeholder="Amina Juma" />
+                </div>
+                <div>
+                  <label for="studentGrade" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_grade">Class / Grade</label>
+                  <select id="studentGrade" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-navy-800 focus:outline-none">
+                    <option value="Baby Class">Baby Class</option>
+                    <option value="Nursery">Nursery</option>
+                    <option value="Standard I">Standard I</option>
+                    <option value="Standard II">Standard II</option>
+                    <option value="Standard III">Standard III</option>
+                    <option value="Standard IV">Standard IV</option>
+                    <option value="Standard V">Standard V</option>
+                    <option value="Standard VI">Standard VI</option>
+                    <option value="Standard VII">Standard VII</option>
+                  </select>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="parentName" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_parent_name">Parent / Guardian Name</label>
+                  <input id="parentName" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+                </div>
+                <div>
+                  <label for="parentPhone" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_phone">Phone Number</label>
+                  <input id="parentPhone" type="tel" required placeholder="+255 7XX XXX XXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+                </div>
+              </div>
+              <button type="submit" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3 rounded-xl shadow transition flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-paper-plane text-amber-400"></i>
+                <span data-i18n="btn_submit_adm">Submit Application</span>
+              </button>
+            </form>
+            <div id="admSuccess" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-semibold"></div>
+          </div>
+
+          <!-- 11. Fees & Donations Payment Form -->
+          <div id="payments" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+            <span class="text-amber-600 font-bold text-xs uppercase tracking-wider" data-i18n="pay_eyebrow">Fees & Donations</span>
+            <h2 class="text-2xl font-extrabold text-navy-900 mt-1" data-i18n="pay_title">School Fees & Donations</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 mb-5" data-i18n="pay_desc">Pay fees or support our school via Mobile Money or Card.</p>
+
+            <form id="quickPayForm" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickPayPurpose" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_pay_type">Payment Purpose</label>
+                  <select id="quickPayPurpose" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-navy-800 focus:outline-none">
+                    <option value="Tuition Fee" data-i18n="opt_fee">Tuition Fee</option>
+                    <option value="Uniform & Books" data-i18n="opt_books">Uniform & Books</option>
+                    <option value="Library Donation" data-i18n="opt_donation">Library Donation</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="quickPayAmount" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_amount">Amount (TZS)</label>
+                  <input id="quickPayAmount" type="number" min="1000" value="50000" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_method">Payment Method</label>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="quickPayMethod" value="M-Pesa" checked class="peer sr-only" />
+                    <div class="text-center py-2 px-2 rounded-xl border border-slate-300 text-xs font-bold peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">M-Pesa</div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="quickPayMethod" value="Mixx by Yas" class="peer sr-only" />
+                    <div class="text-center py-2 px-2 rounded-xl border border-slate-300 text-xs font-bold peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">Mixx by Yas</div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="quickPayMethod" value="Airtel Money" class="peer sr-only" />
+                    <div class="text-center py-2 px-2 rounded-xl border border-slate-300 text-xs font-bold peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">Airtel Money</div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="quickPayMethod" value="Card" class="peer sr-only" />
+                    <div class="text-center py-2 px-2 rounded-xl border border-slate-300 text-xs font-bold peer-checked:bg-navy-900 peer-checked:text-white peer-checked:border-navy-900 transition">Card</div>
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <label for="quickPayRef" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_ref_phone">Student ID / Mobile Number</label>
+                <input id="quickPayRef" type="text" required placeholder="07XX XXX XXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+              </div>
+
+              <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold py-3 rounded-xl shadow transition flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span data-i18n="btn_pay_now">Proceed to Payment</span>
+              </button>
+            </form>
+            <div id="quickPaySuccess" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-semibold"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. School News & Blog Section + 10. Social Media Highlights -->
+      <section id="news" class="py-14 sm:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-amber-600 font-bold text-xs uppercase tracking-wider" data-i18n="news_eyebrow">Latest Updates</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1" data-i18n="news_title">School News & Announcements</h2>
+        </div>
+
+        <div id="newsGrid" class="grid md:grid-cols-3 gap-6 mb-10"></div>
+
+        <!-- 10. Social Media Highlights -->
+        <div class="bg-navy-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold" data-i18n="social_title">Connect With Us on Social Media</h3>
+            <p class="text-blue-200 text-xs sm:text-sm mt-1" data-i18n="social_desc">Follow daily classroom moments, event recaps, and school announcements.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="#news" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-amber-500 hover:text-navy-950 flex items-center justify-center transition" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#news" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-amber-500 hover:text-navy-950 flex items-center justify-center transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#news" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-amber-500 hover:text-navy-950 flex items-center justify-center transition" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#news" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-amber-500 hover:text-navy-950 flex items-center justify-center transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Main Website Footer -->
+    <footer class="bg-navy-950 text-slate-300 pt-12 pb-8 px-4 sm:px-6 lg:px-8 mt-auto no-print">
+      <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-slate-800 text-sm">
+        <div>
+          <div class="font-extrabold text-white text-base mb-2 flex items-center gap-2">
+            <i class="fa-solid fa-graduation-cap text-amber-400"></i>
+            <span>Pamoja School</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed" data-i18n="footer_about">Mbezi St, Dar es Salaam, Tanzania. Nurturing excellence, integrity, and joy in learning.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-2.5 text-xs uppercase tracking-wider" data-i18n="footer_links">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="#admissions" class="hover:text-amber-400 transition" data-i18n="nav_admissions">Admissions</a></li>
+            <li><a href="#calendar" class="hover:text-amber-400 transition" data-i18n="nav_calendar">Calendar</a></li>
+            <li><a href="#gallery" class="hover:text-amber-400 transition" data-i18n="nav_gallery">Gallery</a></li>
+            <li><a href="#payments" class="hover:text-amber-400 transition" data-i18n="nav_payments">Payments</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-2.5 text-xs uppercase tracking-wider" data-i18n="footer_portals">School Portal</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><button type="button" onclick="openPortalMode('parent')" class="hover:text-amber-400 transition link-style" data-i18n="tab_parent">Parent Portal</button></li>
+            <li><button type="button" onclick="openPortalMode('student')" class="hover:text-amber-400 transition link-style" data-i18n="tab_student">Student Portal</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-2.5 text-xs uppercase tracking-wider" data-i18n="footer_location">Visit Us</h4>
+          <p class="text-xs text-slate-400 mb-3">Mbezi St, Dar es Salaam, Tanzania</p>
+          <a href="https://maps.app.goo.gl/soHzEZ5YV8qzpSUx6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy-800 hover:bg-navy-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+            <i class="fa-solid fa-map-location-dot text-amber-400"></i>
+            <span data-i18n="btn_maps">Open Google Maps</span>
+          </a>
+        </div>
+      </div>
+      <p class="text-center text-xs text-slate-500 pt-6">© 2026 Pamoja Nursery & Primary School. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- ==================== 6. PARENT & STUDENT PORTAL MODE ==================== -->
+  <div id="portalMode" class="hidden flex-1 flex flex-col bg-cream">
+    <!-- Portal Sub-Header with Back to School Website -->
+    <div class="bg-navy-900 text-white px-4 sm:px-6 lg:px-8 py-3 border-b border-navy-800 no-print">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="switchMode('website', 'home')" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white text-xs font-bold px-3 py-1.5 rounded-xl transition">
+            <i class="fa-solid fa-arrow-left text-amber-400"></i>
+            <span data-i18n="btn_back_website">School Website</span>
+          </button>
+          <span class="text-xs sm:text-sm font-extrabold text-amber-400" data-i18n="portal_banner_title">Parent & Student Portal</span>
+        </div>
+
+        <!-- Active Portal Controls (Shown when logged in) -->
+        <div id="portalActiveControls" class="hidden flex items-center gap-2 sm:gap-3">
+          <label for="childSelector" class="sr-only" data-i18n="lbl_select_child">Select Child</label>
+          <select id="childSelector" onchange="switchChild(this.value)" class="bg-navy-800 border border-blue-400/30 text-white text-xs font-bold rounded-xl px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-amber-400">
+            <option value="baraka">Baraka Mushi — Standard IV</option>
+            <option value="neema">Neema Mushi — Baby Class</option>
+          </select>
+
+          <button type="button" onclick="logoutPortal()" class="inline-flex items-center gap-1.5 bg-red-500/20 hover:bg-red-500/30 text-red-200 border border-red-400/30 text-xs font-bold px-3 py-1.5 rounded-xl transition">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span class="hidden sm:inline" data-i18n="btn_logout">Logout</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portal Login Screen -->
+    <div id="portalLoginView" class="flex-1 flex items-center justify-center px-4 py-10">
+      <div class="w-full max-w-4xl bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid md:grid-cols-5">
+        <div class="md:col-span-2 bg-navy-900 text-white p-7 flex flex-col justify-between">
+          <div class="space-y-3">
+            <span class="inline-block bg-amber-500/20 text-amber-400 border border-amber-400/30 text-xs font-bold px-3 py-1 rounded-full" data-i18n="login_badge">Official Portal</span>
+            <h1 class="text-2xl font-extrabold leading-tight" data-i18n="portal_login_hero">Pamoja Parent & Student Portal</h1>
+            <p class="text-xs sm:text-sm text-blue-100 leading-relaxed" data-i18n="login_hero_desc">Stay connected with your child’s academic progress, attendance, school fees, and teacher updates in real time.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs text-blue-200">
+            <i class="fa-solid fa-location-dot text-amber-400 mr-1.5"></i>
+            <span>Mbezi St, Dar es Salaam</span>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 p-6 sm:p-9 flex flex-col justify-center">
+          <!-- Parent / Student Role Tabs -->
+          <div class="flex bg-slate-100 p-1 rounded-xl mb-5" role="tablist">
+            <button type="button" id="roleParentTab" onclick="setLoginRole('parent')" class="flex-1 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-white text-navy-900 shadow-sm" data-i18n="tab_parent">Parent Portal</button>
+            <button type="button" id="roleStudentTab" onclick="setLoginRole('student')" class="flex-1 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-600 hover:text-navy-900" data-i18n="tab_student">Student Portal</button>
+          </div>
+
+          <h2 id="loginHeading" class="text-xl font-extrabold text-navy-900" data-i18n="login_parent_heading">Sign in as a Parent</h2>
+          <p class="text-xs text-slate-500 mt-1 mb-4" data-i18n="login_sub">Enter your registered email/phone and password to continue.</p>
+
+          <div id="loginError" class="hidden mb-4 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold"></div>
+
+          <form id="portalLoginForm" class="space-y-4">
+            <div>
+              <label for="loginIdentifier" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_identifier">Email or Phone Number</label>
+              <input id="loginIdentifier" type="text" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800" placeholder="mzazi@pamoja.sc.tz" />
+            </div>
+            <div>
+              <label for="loginPassword" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_password">Password</label>
+              <input id="loginPassword" type="password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800" placeholder="••••••••" />
+            </div>
+            <button type="submit" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3 rounded-xl shadow transition text-sm" data-i18n="btn_sign_in">Sign In</button>
+          </form>
+
+          <div class="mt-5 pt-4 border-t border-slate-200 space-y-2.5">
+            <button type="button" onclick="performDemoLogin()" class="w-full bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold py-2.5 rounded-xl transition flex items-center justify-center gap-2 text-sm shadow-sm">
+              <i class="fa-solid fa-bolt"></i>
+              <span data-i18n="btn_demo_login">One-Click Demo Login</span>
+            </button>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-600 flex flex-wrap items-center justify-between gap-1">
+              <span class="font-bold text-navy-900" data-i18n="demo_hint_title">Demo Credentials:</span>
+              <span id="demoCredsText" class="font-mono text-[11px]">mzazi@pamoja.sc.tz / pamoja2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portal Authenticated Dashboard -->
+    <div id="portalDashboardView" class="hidden flex-1 flex flex-col md:flex-row">
+      <!-- Desktop Sidebar -->
+      <aside class="hidden md:flex flex-col w-60 bg-navy-900 text-blue-100 p-4 gap-1 shrink-0 no-print">
+        <button type="button" onclick="switchPortalTabView('overview')" class="portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition" data-pview="overview">
+          <i class="fa-solid fa-gauge-high w-4"></i>
+          <span data-i18n="pnav_overview">Overview</span>
+        </button>
+        <button type="button" onclick="switchPortalTabView('academics')" class="portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition" data-pview="academics">
+          <i class="fa-solid fa-book-open w-4"></i>
+          <span data-i18n="pnav_academics">Academic Progress</span>
+        </button>
+        <button type="button" onclick="switchPortalTabView('attendance')" class="portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition" data-pview="attendance">
+          <i class="fa-solid fa-calendar-check w-4"></i>
+          <span data-i18n="pnav_attendance">Attendance</span>
+        </button>
+        <button type="button" onclick="switchPortalTabView('fees')" class="portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition" data-pview="fees">
+          <i class="fa-solid fa-wallet w-4"></i>
+          <span data-i18n="pnav_fees">Fees & Payments</span>
+        </button>
+        <button type="button" onclick="switchPortalTabView('messages')" class="portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition" data-pview="messages">
+          <i class="fa-solid fa-comments w-4"></i>
+          <span data-i18n="pnav_messages">Messages & Notices</span>
+        </button>
+        <button type="button" onclick="switchPortalTabView('profile')" class="portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition" data-pview="profile">
+          <i class="fa-solid fa-user-gear w-4"></i>
+          <span data-i18n="pnav_profile">Profile & Settings</span>
+        </button>
+      </aside>
+
+      <!-- Portal Dynamic Content -->
+      <div id="portalMainContent" class="flex-1 p-4 sm:p-6 lg:p-8 pb-24 md:pb-8 overflow-y-auto"></div>
+    </div>
+
+    <!-- Mobile Bottom Bar for Portal Dashboard -->
+    <div id="portalMobileNav" class="hidden md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 grid grid-cols-5 text-[10px] font-bold shadow-lg no-print">
+      <button type="button" onclick="switchPortalTabView('overview')" class="pmob-btn flex flex-col items-center justify-center py-2.5 gap-1" data-pview="overview">
+        <i class="fa-solid fa-gauge-high text-sm"></i>
+        <span data-i18n="pmob_overview">Home</span>
+      </button>
+      <button type="button" onclick="switchPortalTabView('academics')" class="pmob-btn flex flex-col items-center justify-center py-2.5 gap-1" data-pview="academics">
+        <i class="fa-solid fa-book-open text-sm"></i>
+        <span data-i18n="pmob_academics">Grades</span>
+      </button>
+      <button type="button" onclick="switchPortalTabView('attendance')" class="pmob-btn flex flex-col items-center justify-center py-2.5 gap-1" data-pview="attendance">
+        <i class="fa-solid fa-calendar-check text-sm"></i>
+        <span data-i18n="pmob_attendance">Attend</span>
+      </button>
+      <button type="button" onclick="switchPortalTabView('fees')" class="pmob-btn flex flex-col items-center justify-center py-2.5 gap-1" data-pview="fees">
+        <i class="fa-solid fa-wallet text-sm"></i>
+        <span data-i18n="pmob_fees">Fees</span>
+      </button>
+      <button type="button" onclick="switchPortalTabView('messages')" class="pmob-btn flex flex-col items-center justify-center py-2.5 gap-1" data-pview="messages">
+        <i class="fa-solid fa-comments text-sm"></i>
+        <span data-i18n="pmob_messages">Chat</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 8. BILINGUAL AI CHAT ASSISTANT WIDGET ==================== -->
+  <div class="fixed bottom-20 md:bottom-5 right-4 sm:right-5 z-40 no-print">
+    <div id="chatWindow" class="hidden mb-3 w-80 sm:w-96 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[26rem]">
+      <div class="bg-navy-900 text-white px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-amber-400 text-navy-950 flex items-center justify-center font-bold"><i class="fa-solid fa-robot"></i></div>
+          <div>
+            <p class="text-sm font-bold leading-none" data-i18n="chat_header">Pamoja Assistant</p>
+            <p class="text-[11px] text-blue-200 mt-0.5" data-i18n="chat_sub">Instant Support • SW / EN</p>
+          </div>
+        </div>
+        <button type="button" onclick="toggleChat(false)" class="text-blue-200 hover:text-white text-lg leading-none">&times;</button>
+      </div>
+      <div id="chatMessages" class="p-3.5 space-y-2.5 overflow-y-auto flex-1 bg-slate-50 text-xs sm:text-sm">
+        <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-3 shadow-sm text-slate-700" data-i18n="chat_welcome">
+          Habari / Hello! Ask me about admissions, fees, location, or the Parent Portal.
+        </div>
+      </div>
+      <form onsubmit="sendChatMessage(event)" class="p-2.5 bg-white border-t border-slate-200 flex gap-2">
+        <input id="chatInput" type="text" class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" placeholder="Ask a question..." />
+        <button type="submit" class="bg-navy-900 hover:bg-navy-800 text-white px-3.5 py-2 rounded-xl transition"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+
+    <button type="button" onclick="toggleChat()" class="ml-auto flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white px-4 py-3 rounded-full shadow-xl border-2 border-amber-400 transition">
+      <i class="fa-solid fa-comments text-amber-400"></i>
+      <span class="font-bold text-xs sm:text-sm" data-i18n="chat_fab">Need Help?</span>
+    </button>
+  </div>
+
+  <!-- ==================== SHARED MODAL & TOAST ==================== -->
+  <div id="modalOverlay" class="hidden fixed inset-0 z-50 bg-navy-950/65 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModal()">
+    <div id="modalBox" class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden fade-in max-h-[90vh] flex flex-col" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <div id="toast" class="hidden fixed top-20 right-4 z-50 bg-navy-900 text-white px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2 border border-amber-400/50 no-print">
+    <i class="fa-solid fa-circle-check text-amber-400"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION ==================== -->
+  <script>
+    // ---------- STATE ----------
+    let currentLang = localStorage.getItem('pamoja_lang') || 'en';
+    let currentMode = localStorage.getItem('pamoja_mode') || 'website'; // 'website' | 'portal'
+    let portalLoggedIn = sessionStorage.getItem('pamoja_portal_auth') === 'true';
+    let loginRole = sessionStorage.getItem('pamoja_portal_role') || 'parent';
+    let currentPortalTab = 'overview';
+    let currentChildId = 'baraka';
+    let currentTerm = 'term1';
+    let currentEventFilter = 'all';
+
+    // ---------- BILINGUAL DICTIONARY ----------
+    const dict = {
+      en: {
+        top_hours: 'Mon - Fri: 7:30 AM - 4:00 PM',
+        a11y_btn: 'Accessibility',
+        brand_sub: 'Nursery & Primary School',
+        nav_home: 'Home',
+        nav_academics: 'Academics',
+        nav_admissions: 'Admissions',
+        nav_calendar: 'Calendar',
+        nav_gallery: 'Gallery',
+        nav_news: 'News',
+        nav_payments: 'Payments',
+        btn_parent_portal: 'Parent Portal',
+        hero_badge: 'Admissions Open 2027 • Mbezi St, Dar es Salaam',
+        hero_title: 'Empowering Young Minds for a Brighter Tomorrow',
+        hero_desc: 'Providing an inclusive, safe, and inspiring Nursery & Primary education where every child builds strong academic foundations, confidence, and lifelong character.',
+        hero_cta_apply: 'Apply Online Now',
+        hero_feat1: 'ADA Accessible',
+        hero_feat2: 'Baby Class – Std VII',
+        hero_feat3: 'Bilingual (EN / SW)',
+        acad_eyebrow: 'Our Programs',
+        acad_title: 'Quality Education at Every Stage',
+        acad_desc: 'Structured learning pathways designed to nurture curiosity, literacy, numeracy, and creativity.',
+        prog1_title: 'Nursery & Baby Class',
+        prog1_desc: 'Play-based learning, phonics, early numeracy, and social skills in a caring environment.',
+        prog2_title: 'Lower Primary (Std I – III)',
+        prog2_desc: 'Strong reading, writing, mathematics, Kiswahili, English, and creative arts foundations.',
+        prog3_title: 'Upper Primary (Std IV – VII)',
+        prog3_desc: 'Science, ICT, leadership, sports, and comprehensive national exam preparation.',
+        cal_eyebrow: 'School Calendar',
+        cal_title: 'Upcoming Events & Activities',
+        filter_all: 'All',
+        filter_academic: 'Academic',
+        filter_sports: 'Sports',
+        filter_parents: 'Parents',
+        gal_eyebrow: 'Student Media Gallery',
+        gal_title: 'Life at Pamoja School',
+        gal_desc: 'Click any photo to open the lightbox viewer.',
+        cap_1: 'Interactive Classroom Learning',
+        cap_2: 'Science & Discovery Lab',
+        cap_3: 'Arts, Music & Culture',
+        cap_4: 'Sports & Teamwork Day',
+        adm_eyebrow: 'Admissions 2027',
+        adm_title: 'Online Enrollment Form',
+        adm_desc: 'Apply for Baby Class up to Standard VII. Instant confirmation below.',
+        lbl_student_name: 'Student Full Name',
+        lbl_grade: 'Class / Grade',
+        lbl_parent_name: 'Parent / Guardian Name',
+        lbl_phone: 'Phone Number',
+        btn_submit_adm: 'Submit Application',
+        pay_eyebrow: 'Fees & Donations',
+        pay_title: 'School Fees & Donations',
+        pay_desc: 'Pay fees or support our school via Mobile Money or Card.',
+        lbl_pay_type: 'Payment Purpose',
+        opt_fee: 'Tuition Fee',
+        opt_books: 'Uniform & Books',
+        opt_donation: 'Library Donation',
+        lbl_amount: 'Amount (TZS)',
+        lbl_method: 'Payment Method',
+        lbl_ref_phone: 'Student ID / Mobile Number',
+        btn_pay_now: 'Proceed to Payment',
+        news_eyebrow: 'Latest Updates',
+        news_title: 'School News & Announcements',
+        read_more: 'Read Full Article',
+        social_title: 'Connect With Us on Social Media',
+        social_desc: 'Follow daily classroom moments, event recaps, and school announcements.',
+        footer_about: 'Mbezi St, Dar es Salaam, Tanzania. Nurturing excellence, integrity, and joy in learning.',
+        footer_links: 'Quick Links',
+        footer_portals: 'School Portal',
+        footer_location: 'Visit Us',
+        btn_maps: 'Open Google Maps',
+        btn_back_website: 'School Website',
+        portal_banner_title: 'Parent & Student Portal',
+        lbl_select_child: 'Select Child',
+        btn_logout: 'Logout',
+        login_badge: 'Official Portal',
+        portal_login_hero: 'Pamoja Parent & Student Portal',
+        login_hero_desc: 'Stay connected with your child’s academic progress, attendance, school fees, and teacher updates in real time.',
+        tab_parent: 'Parent Portal',
+        tab_student: 'Student Portal',
+        login_parent_heading: 'Sign in as a Parent',
+        login_student_heading: 'Sign in as a Student',
+        login_sub: 'Enter your registered email/phone and password to continue.',
+        lbl_identifier: 'Email or Phone Number',
+        lbl_password: 'Password',
+        btn_sign_in: 'Sign In',
+        btn_demo_login: 'One-Click Demo Login',
+        demo_hint_title: 'Demo Credentials:',
+        err_empty: 'Please enter both your email/phone and password.',
+        pnav_overview: 'Overview',
+        pnav_academics: 'Academic Progress',
+        pnav_attendance: 'Attendance',
+        pnav_fees: 'Fees & Payments',
+        pnav_messages: 'Messages & Notices',
+        pnav_profile: 'Profile & Settings',
+        pmob_overview: 'Home',
+        pmob_academics: 'Grades',
+        pmob_attendance: 'Attend',
+        pmob_fees: 'Fees',
+        pmob_messages: 'Chat',
+        welcome_back: 'Welcome back',
+        kpi_attendance: 'Attendance',
+        kpi_average: 'Term Average',
+        kpi_balance: 'Fee Balance',
+        kpi_events: 'Upcoming Events',
+        quick_actions: 'Quick Actions',
+        qa_pay: 'Pay School Fees',
+        qa_report: 'Printable Report Card',
+        qa_message: 'Message Class Teacher',
+        qa_profile: 'Accessibility Settings',
+        recent_announcements: 'Recent Notices',
+        acad_title: 'Academic Progress',
+        term1: 'Term 1 — 2026',
+        term2: 'Term 2 — 2026',
+        btn_print_report: 'Printable Report Card',
+        th_subject: 'Subject',
+        th_score: 'Score (%)',
+        th_grade: 'Grade',
+        th_remarks: 'Remarks',
+        attend_title: 'Attendance Summary',
+        present: 'Present',
+        absent: 'Absent',
+        late: 'Late',
+        recent_log: 'Recent Daily Attendance',
+        th_date: 'Date',
+        th_status: 'Status',
+        th_note: 'Note',
+        fees_title: 'Fees & Payments',
+        fee_tuition: 'Tuition Fee',
+        fee_transport: 'School Transport',
+        fee_meals: 'Meals & Lunch',
+        fee_total: 'Total Billed',
+        fee_paid: 'Total Paid',
+        fee_balance: 'Remaining Balance',
+        btn_make_payment: 'Make Payment',
+        payment_history: 'Payment History & Receipts',
+        th_ref: 'Receipt No.',
+        th_method: 'Method',
+        th_amount: 'Amount (TZS)',
+        th_action: 'Receipt',
+        btn_view_receipt: 'Receipt',
+        messages_title: 'Messages & Notices',
+        chat_with: 'Class Teacher Chat',
+        chat_placeholder: 'Write a message to the teacher...',
+        btn_send: 'Send',
+        official_notices: 'School Notices',
+        profile_title: 'Profile & Settings',
+        parent_info: 'Parent / Guardian Info',
+        student_info: 'Student Info',
+        accessibility_settings: 'ADA Accessibility Controls',
+        a11y_modal_title: 'ADA Accessibility Toolbar',
+        a11y_large_text: 'Larger Text Size',
+        a11y_contrast: 'High Contrast Mode',
+        a11y_underline: 'Underline Links & Buttons',
+        a11y_spacing: 'Increased Reading Spacing',
+        a11y_reset: 'Reset Accessibility',
+        lbl_on: 'On',
+        lbl_off: 'Off',
+        pay_modal_title: 'Pay School Fees',
+        pay_amount_lbl: 'Amount (TZS)',
+        pay_method_lbl: 'Payment Method',
+        pay_phone_lbl: 'Mobile Number / Card Ref',
+        btn_confirm_pay: 'Confirm Payment',
+        btn_close: 'Close',
+        btn_print: 'Print / Save PDF',
+        chat_header: 'Pamoja Assistant',
+        chat_sub: 'Instant Support • SW / EN',
+        chat_welcome: 'Hello! Ask me about admissions, fees, location, or the Parent Portal.',
+        chat_fab: 'Need Help?',
+        toast_paid: 'Payment processed! Balance and receipt updated.',
+        toast_msg: 'Message sent to class teacher.',
+        toast_logged_out: 'Logged out of portal.'
+      },
+      sw: {
+        top_hours: 'Jumatatu - Ijumaa: 7:30 Asubuhi - 4:00 Jioni',
+        a11y_btn: 'Ufikivu',
+        brand_sub: 'Shule ya Awali na Msingi',
+        nav_home: 'Nyumbani',
+        nav_academics: 'Taaluma',
+        nav_admissions: 'Uandikishaji',
+        nav_calendar: 'Kalenda',
+        nav_gallery: 'Picha',
+        nav_news: 'Habari',
+        nav_payments: 'Malipo',
+        btn_parent_portal: 'Tovuti ya Wazazi',
+        hero_badge: 'Usajili wa 2027 Umeanza • Mbezi St, Dar es Salaam',
+        hero_title: 'Kujenga Akili za Vijana kwa Maisha Bora ya Baadaye',
+        hero_desc: 'Tunatoa elimu bora ya Awali na Msingi katika mazingira salama na shirikishi ambapo kila mtoto hujenga msingi imara wa taaluma, kujiamini, na maadili mema.',
+        hero_cta_apply: 'Tuma Maombi Mtandaoni',
+        hero_feat1: 'Inafikika kwa Wote',
+        hero_feat2: 'Baby Class – Darasa VII',
+        hero_feat3: 'Lugha Mbili (EN / SW)',
+        acad_eyebrow: 'Programu Zetu',
+        acad_title: 'Elimu Bora katika Kila Hatua',
+        acad_desc: 'Mitaala iliyopangwa vyema kukuza udadisi, kusoma, kuandika, kuhesabu, na ubunifu.',
+        prog1_title: 'Chekechea na Baby Class',
+        prog1_desc: 'Kujifunza kwa michezo, sauti za herufi, hesabu za awali, na stadi za kijamii.',
+        prog2_title: 'Msingi wa Chini (Darasa I – III)',
+        prog2_desc: 'Msingi imara wa kusoma, kuandika, hisabati, Kiswahili, Kiingereza, na sanaa za ubunifu.',
+        prog3_title: 'Msingi wa Juu (Darasa IV – VII)',
+        prog3_desc: 'Sayansi, TEHAMA, uongozi, michezo, na maandalizi kamili ya mitihani ya taifa.',
+        cal_eyebrow: 'Kalenda ya Shule',
+        cal_title: 'Matukio na Shughuli Zijazo',
+        filter_all: 'Yote',
+        filter_academic: 'Taaluma',
+        filter_sports: 'Michezo',
+        filter_parents: 'Wazazi',
+        gal_eyebrow: 'Matunzio ya Wanafunzi',
+        gal_title: 'Maisha Shuleni Pamoja',
+        gal_desc: 'Bofya picha yoyote kuifungua kwa ukubwa.',
+        cap_1: 'Ujifunzaji Shirikishi Darasani',
+        cap_2: 'Maabara ya Sayansi na Ugunduzi',
+        cap_3: 'Sanaa, Muziki na Utamaduni',
+        cap_4: 'Siku ya Michezo na Ushirikiano',
+        adm_eyebrow: 'Uandikishaji 2027',
+        adm_title: 'Fomu ya Usajili Mtandaoni',
+        adm_desc: 'Omba nafasi kuanzia Baby Class hadi Darasa la VII. Uthibitisho wa papo hapo hapa chini.',
+        lbl_student_name: 'Jina Kamili la Mwanafunzi',
+        lbl_grade: 'Darasa',
+        lbl_parent_name: 'Jina la Mzazi / Mlezi',
+        lbl_phone: 'Namba ya Simu',
+        btn_submit_adm: 'Tuma Maombi',
+        pay_eyebrow: 'Ada na Michango',
+        pay_title: 'Ada za Shule na Michango',
+        pay_desc: 'Lipa ada au changia shule kupitia Mobile Money au Kadi.',
+        lbl_pay_type: 'Sababu ya Malipo',
+        opt_fee: 'Ada ya Masomo',
+        opt_books: 'Sare na Vitabu',
+        opt_donation: 'Mchango wa Maktaba',
+        lbl_amount: 'Kiasi (TZS)',
+        lbl_method: 'Njia ya Malipo',
+        lbl_ref_phone: 'Namba ya Mwanafunzi / Simu',
+        btn_pay_now: 'Endelea na Malipo',
+        news_eyebrow: 'Taarifa Mpya',
+        news_title: 'Habari na Matangazo ya Shule',
+        read_more: 'Soma Makala Kamili',
+        social_title: 'Ungana Nasi Mitandaoni',
+        social_desc: 'Fuatilia matukio ya kila siku darasani, picha za sherehe, na matangazo ya shule.',
+        footer_about: 'Mbezi St, Dar es Salaam, Tanzania. Tunalea ubora, uadilifu, na furaha ya kujifunza.',
+        footer_links: 'Viungo vya Haraka',
+        footer_portals: 'Tovuti ya Shule',
+        footer_location: 'Tutembelee',
+        btn_maps: 'Fungua Google Maps',
+        btn_back_website: 'Tovuti ya Shule',
+        portal_banner_title: 'Tovuti ya Wazazi na Wanafunzi',
+        lbl_select_child: 'Chagua Mtoto',
+        btn_logout: 'Toka',
+        login_badge: 'Tovuti Rasmi',
+        portal_login_hero: 'Tovuti ya Wazazi na Wanafunzi Pamoja',
+        login_hero_desc: 'Fuatilia maendeleo ya masomo ya mtoto wako, mahudhurio, ada za shule, na taarifa za walimu kwa urahisi.',
+        tab_parent: 'Tovuti ya Wazazi',
+        tab_student: 'Tovuti ya Wanafunzi',
+        login_parent_heading: 'Ingia kama Mzazi',
+        login_student_heading: 'Ingia kama Mwanafunzi',
+        login_sub: 'Weka barua pepe/namba ya simu na nywila yako kuendelea.',
+        lbl_identifier: 'Barua Pepe au Namba ya Simu',
+        lbl_password: 'Nywila',
+        btn_sign_in: 'Ingia',
+        btn_demo_login: 'Ingia Haraka (Demo)',
+        demo_hint_title: 'Taarifa za Demo:',
+        err_empty: 'Tafadhali jaza barua pepe/simu na nywila yako.',
+        pnav_overview: 'Muhtasari',
+        pnav_academics: 'Maendeleo ya Masomo',
+        pnav_attendance: 'Mahudhurio',
+        pnav_fees: 'Ada na Malipo',
+        pnav_messages: 'Ujumbe na Matangazo',
+        pnav_profile: 'Wasifu na Mipangilio',
+        pmob_overview: 'Nyumbani',
+        pmob_academics: 'Masomo',
+        pmob_attendance: 'Mahudh.',
+        pmob_fees: 'Ada',
+        pmob_messages: 'Ujumbe',
+        welcome_back: 'Karibu tena',
+        kpi_attendance: 'Mahudhurio',
+        kpi_average: 'Wastani wa Muhula',
+        kpi_balance: 'Deni la Ada',
+        kpi_events: 'Matukio Yajayo',
+        quick_actions: 'Hatua za Haraka',
+        qa_pay: 'Lipa Ada ya Shule',
+        qa_report: 'Ripoti ya Kuchapisha',
+        qa_message: 'Mwandikie Mwalimu',
+        qa_profile: 'Mipangilio ya Ufikivu',
+        recent_announcements: 'Matangazo ya Karibuni',
+        acad_title: 'Maendeleo ya Masomo',
+        term1: 'Muhula wa 1 — 2026',
+        term2: 'Muhula wa 2 — 2026',
+        btn_print_report: 'Ripoti ya Kuchapisha',
+        th_subject: 'Somo',
+        th_score: 'Alama (%)',
+        th_grade: 'Daraja',
+        th_remarks: 'Maoni',
+        attend_title: 'Muhtasari wa Mahudhurio',
+        present: 'Alihudhuria',
+        absent: 'Hakuhudhuria',
+        late: 'Alichelewa',
+        recent_log: 'Mahudhurio ya Siku za Karibuni',
+        th_date: 'Tarehe',
+        th_status: 'Hali',
+        th_note: 'Maelezo',
+        fees_title: 'Ada na Malipo',
+        fee_tuition: 'Ada ya Masomo',
+        fee_transport: 'Usafiri wa Shule',
+        fee_meals: 'Chakula cha Mchana',
+        fee_total: 'Jumla ya Bili',
+        fee_paid: 'Jumla Iliyolipwa',
+        fee_balance: 'Salio Lililobaki',
+        btn_make_payment: 'Fanya Malipo',
+        payment_history: 'Historia ya Malipo na Risiti',
+        th_ref: 'Namba ya Risiti',
+        th_method: 'Njia',
+        th_amount: 'Kiasi (TZS)',
+        th_action: 'Risiti',
+        btn_view_receipt: 'Risiti',
+        messages_title: 'Ujumbe na Matangazo',
+        chat_with: 'Mazungumzo na Mwalimu',
+        chat_placeholder: 'Andika ujumbe kwa mwalimu...',
+        btn_send: 'Tuma',
+        official_notices: 'Matangazo Rasmi',
+        profile_title: 'Wasifu na Mipangilio',
+        parent_info: 'Taarifa za Mzazi / Mlezi',
+        student_info: 'Taarifa za Mwanafunzi',
+        accessibility_settings: 'Vidhibiti vya Ufikivu (ADA)',
+        a11y_modal_title: 'Upau wa Ufikivu (ADA)',
+        a11y_large_text: 'Kuza Ukubwa wa Maandishi',
+        a11y_contrast: 'Hali ya Utofautishaji Mkubwa',
+        a11y_underline: 'Pigia MSTARI Viungo na Vitufe',
+        a11y_spacing: 'Ongeza Nafasi ya Kusoma',
+        a11y_reset: 'Rejesha Mipangilio',
+        lbl_on: 'Washa',
+        lbl_off: 'Zima',
+        pay_modal_title: 'Lipa Ada ya Shule',
+        pay_amount_lbl: 'Kiasi (TZS)',
+        pay_method_lbl: 'Njia ya Malipo',
+        pay_phone_lbl: 'Namba ya Simu / Kadi',
+        btn_confirm_pay: 'Thibitisha Malipo',
+        btn_close: 'Funga',
+        btn_print: 'Chapisha / Hifadhi PDF',
+        chat_header: 'Msaidizi wa Pamoja',
+        chat_sub: 'Msaada wa Haraka • SW / EN',
+        chat_welcome: 'Habari! Niulize kuhusu uandikishaji, ada, eneo, au Tovuti ya Wazazi.',
+        chat_fab: 'Unahitaji Msaada?',
+        toast_paid: 'Malipo yamekamilika! Salio na risiti vimesasishwa.',
+        toast_msg: 'Ujumbe umetumwa kwa mwalimu.',
+        toast_logged_out: 'Umetoka kwenye tovuti ya portal.'
+      }
+    };
+
+    // ---------- SCHOOL DATA ----------
+    const eventsData = [
+      { id: 1, category: 'academic', date: '18 JAN', title_en: 'Science & Innovation Fair', title_sw: 'Maonesho ya Sayansi na Ubunifu', desc_en: 'Students showcase eco-friendly projects.', desc_sw: 'Wanafunzi wanaonesha miradi ya sayansi.' },
+      { id: 2, category: 'sports', date: '06 FEB', title_en: 'Inter-House Sports Day', title_sw: 'Siku ya Michezo ya Shule', desc_en: 'Football, athletics, and relays at Mbezi.', desc_sw: 'Soka, riadha, na michezo ya pamoja.' },
+      { id: 3, category: 'parents', date: '15 FEB', title_en: 'Parent-Teacher Assembly', title_sw: 'Mkutano wa Wazazi na Walimu', desc_en: 'Term 1 academic & welfare review.', desc_sw: 'Tathmini ya maendeleo ya Muhula wa 1.' }
+    ];
+
+    const newsData = [
+      {
+        id: 1,
+        date: '12 DEC 2026',
+        title_en: 'Pamoja Students Shine in Dar es Salaam Math Challenge',
+        title_sw: 'Wanafunzi wa Pamoja Wafanya Vizuri Shindano la Hisabati',
+        summary_en: 'Standard IV & VI learners earned top honors among participating schools.',
+        summary_sw: 'Wanafunzi wa Darasa la IV na VI walipata alama za juu miongoni mwa shule.',
+        body_en: 'Our learners at Pamoja Nursery & Primary School demonstrated strong analytical thinking, teamwork, and confidence during the regional mathematics challenge. Teachers and parents celebrated their hard work and consistency.',
+        body_sw: 'Wanafunzi wetu wa Pamoja Nursery & Primary School wameonesha umahiri mkubwa wa kufikiri, ushirikiano, na kujiamini katika shindano la hisabati. Walimu na wazazi wamepongeza bidii yao.'
+      },
+      {
+        id: 2,
+        date: '04 DEC 2026',
+        title_en: 'New Bilingual Reading Corner Opens',
+        title_sw: 'Kona Mpya ya Kusoma ya Lugha Mbili Yafunguliwa',
+        summary_en: 'Fresh Kiswahili and English storybooks added for Baby Class to Std VII.',
+        summary_sw: 'Vitabu vipya vya hadithi vya Kiswahili na Kiingereza vimeongezwa.',
+        body_en: 'Every class now has access to graded English and Kiswahili readers designed to build joyful reading habits from early childhood through upper primary.',
+        body_sw: 'Kila darasa sasa lina vitabu vya hadithi vya Kiingereza na Kiswahili vilivyopangwa kukuza tabia ya kusoma kuanzia Baby Class hadi Darasa la VII.'
+      },
+      {
+        id: 3,
+        date: '25 NOV 2026',
+        title_en: '2027 Admissions & Portal Access Active',
+        title_sw: 'Usajili wa 2027 na Tovuti ya Wazazi Vinaendelea',
+        summary_en: 'Parents can apply online or sign in to the Parent & Student Portal.',
+        summary_sw: 'Wazazi wanaweza kutuma maombi mtandaoni au kuingia kwenye Tovuti ya Wazazi.',
+        body_en: 'Prospective parents in Mbezi St, Dar es Salaam can complete the online admissions form anytime, while enrolled families can check grades, attendance, and fees inside the portal.',
+        body_sw: 'Wazazi wa Mbezi St, Dar es Salaam wanaweza kujaza fomu ya usajili mtandaoni muda wowote, na wazazi waliokwishaandikisha wanaweza kufuatilia masomo, mahudhurio, na ada kwenye portal.'
+      }
+    ];
+
+    const childrenData = {
+      baraka: {
+        name: 'Baraka Mushi',
+        grade: 'Standard IV',
+        studentId: 'PMJ-2026-0412',
+        teacher: 'Mwl. Grace Mwamba',
+        attendanceRate: 96,
+        presentDays: 58,
+        absentDays: 1,
+        lateDays: 2,
+        upcomingEvents: 3,
+        grades: {
+          term1: [
+            { subject_en: 'Mathematics', subject_sw: 'Hisabati', score: 88, grade: 'A', rem_en: 'Excellent problem solver', rem_sw: 'Hodari sana wa hesabu' },
+            { subject_en: 'English', subject_sw: 'Kiingereza', score: 82, grade: 'A', rem_en: 'Strong reading skills', rem_sw: 'Anasoma kwa ufasaha' },
+            { subject_en: 'Kiswahili', subject_sw: 'Kiswahili', score: 91, grade: 'A', rem_en: 'Outstanding comprehension', rem_sw: 'Uelewa wa hali ya juu' },
+            { subject_en: 'Science', subject_sw: 'Sayansi', score: 79, grade: 'B', rem_en: 'Active in lab tasks', rem_sw: 'Mshiriki mzuri wa majaribio' },
+            { subject_en: 'Social Studies', subject_sw: 'Maarifa ya Jamii', score: 84, grade: 'A', rem_en: 'Very attentive in class', rem_sw: 'Msikivu sana darasani' }
+          ],
+          term2: [
+            { subject_en: 'Mathematics', subject_sw: 'Hisabati', score: 90, grade: 'A', rem_en: 'Consistent top work', rem_sw: 'Mwendelezo mzuri sana' },
+            { subject_en: 'English', subject_sw: 'Kiingereza', score: 85, grade: 'A', rem_sw: 'Improved writing', rem_sw: 'Uandishi umeimarika' },
+            { subject_en: 'Kiswahili', subject_sw: 'Kiswahili', score: 92, grade: 'A', rem_en: 'Fluent & confident', rem_sw: 'Hodari wa lugha' },
+            { subject_en: 'Science', subject_sw: 'Sayansi', score: 83, grade: 'A', rem_en: 'Great project work', rem_sw: 'Mradi mzuri wa sayansi' },
+            { subject_en: 'Social Studies', subject_sw: 'Maarifa ya Jamii', score: 86, grade: 'A', rem_sw: 'Well prepared', rem_sw: 'Hujiandaa vyema' }
+          ]
+        },
+        attendanceLog: [
+          { date: '17 Dec 2026', status: 'Present', note_en: 'Arrived 7:20 AM', note_sw: 'Aliwasili 7:20 Asubuhi' },
+          { date: '16 Dec 2026', status: 'Present', note_en: 'On time', note_sw: 'Alifika kwa wakati' },
+          { date: '15 Dec 2026', status: 'Late', note_en: 'Rain delay (8:02 AM)', note_sw: 'Foleni ya mvua (8:02 Asubuhi)' },
+          { date: '14 Dec 2026', status: 'Present', note_en: 'On time', note_sw: 'Alifika kwa wakati' }
+        ],
+        fees: { tuition: 650000, transport: 180000, meals: 120000, paid: 700000 },
+        payments: [
+          { ref: 'RCT-2026-109', date: '10 Sep 2026', method: 'M-Pesa', amount: 450000 },
+          { ref: 'RCT-2026-248', date: '04 Nov 2026', method: 'Mixx by Yas', amount: 250000 }
+        ],
+        messages: [
+          { from: 'teacher', text_en: 'Hello Mr. Mushi, Baraka did wonderfully in today’s Mathematics quiz!', text_sw: 'Habari Bw. Mushi, Baraka amefanya vizuri sana kwenye mtihani wa Hisabati leo!', time: '09:40 AM' },
+          { from: 'parent', text_en: 'Thank you so much Mwl. Grace! We are proud of him.', text_sw: 'Asante sana Mwl. Grace! Tunajivunia maendeleo yake.', time: '10:05 AM' }
+        ]
+      },
+      neema: {
+        name: 'Neema Mushi',
+        grade: 'Baby Class',
+        studentId: 'PMJ-2026-0891',
+        teacher: 'Mwl. Anna Kikoti',
+        attendanceRate: 98,
+        presentDays: 59,
+        absentDays: 0,
+        lateDays: 1,
+        upcomingEvents: 2,
+        grades: {
+          term1: [
+            { subject_en: 'Phonics & Sounds', subject_sw: 'Sauti za Herufi', score: 92, grade: 'A', rem_en: 'Loves reading rhymes', rem_sw: 'Anapenda mashairi ya herufi' },
+            { subject_en: 'Early Numeracy', subject_sw: 'Hesabu za Awali', score: 88, grade: 'A', rem_en: 'Counts 1–50 easily', rem_sw: 'Anahesabu 1–50 kwa urahisi' },
+            { subject_en: 'Kiswahili Oral', subject_sw: 'Kiswahili cha Mazungumzo', score: 94, grade: 'A', rem_en: 'Very expressive', rem_sw: 'Anajieleza kwa ufasaha' },
+            { subject_en: 'Creative Arts', subject_sw: 'Sanaa na Ubunifu', score: 95, grade: 'A', rem_en: 'Joyful painter', rem_sw: 'Mchoraji mahiri' },
+            { subject_en: 'Social Skills', subject_sw: 'Stadi za Kijamii', score: 90, grade: 'A', rem_en: 'Friendly & caring', rem_sw: 'Mpole na mwenye ushirikiano' }
+          ],
+          term2: [
+            { subject_en: 'Phonics & Sounds', subject_sw: 'Sauti za Herufi', score: 94, grade: 'A', rem_en: 'Reading short words', rem_sw: 'Anasoma maneno mafupi' },
+            { subject_en: 'Early Numeracy', subject_sw: 'Hesabu za Awali', score: 90, grade: 'A', rem_en: 'Great shape recognition', rem_sw: 'Anatambua maumbo vyema' },
+            { subject_en: 'Kiswahili Oral', subject_sw: 'Kiswahili cha Mazungumzo', score: 95, grade: 'A', rem_en: 'Confident storyteller', rem_sw: 'Msimulizi jasiri' },
+            { subject_en: 'Creative Arts', subject_sw: 'Sanaa na Ubunifu', score: 96, grade: 'A', rem_en: 'Wonderful imagination', rem_sw: 'Ubunifu wa hali ya juu' },
+            { subject_en: 'Social Skills', subject_sw: 'Stadi za Kijamii', score: 93, grade: 'A', rem_en: 'Shares well with peers', rem_sw: 'Anashirikiana na wenzake' }
+          ]
+        },
+        attendanceLog: [
+          { date: '17 Dec 2026', status: 'Present', note_en: 'Arrived 7:20 AM', note_sw: 'Aliwasili 7:20 Asubuhi' },
+          { date: '16 Dec 2026', status: 'Present', note_en: 'Happy morning', note_sw: 'Asubuhi njema' },
+          { date: '15 Dec 2026', status: 'Present', note_en: 'On time', note_sw: 'Alifika kwa wakati' },
+          { date: '14 Dec 2026', status: 'Present', note_en: 'On time', note_sw: 'Alifika kwa wakati' }
+        ],
+        fees: { tuition: 500000, transport: 180000, meals: 100000, paid: 600000 },
+        payments: [
+          { ref: 'RCT-2026-112', date: '10 Sep 2026', method: 'Airtel Money', amount: 400000 },
+          { ref: 'RCT-2026-260', date: '08 Nov 2026', method: 'Card', amount: 200000 }
+        ],
+        messages: [
+          { from: 'teacher', text_en: 'Neema painted a lovely sunflower today during Creative Arts!', text_sw: 'Neema amechora ua zuri sana leo kwenye somo la Sanaa!', time: '11:15 AM' }
+        ]
+      }
+    };
+
+    const noticesData = [
+      { date: '16 Dec 2026', title_en: 'Term 1 Closing Assembly', title_sw: 'Sherehe ya Kufunga Muhula wa 1', body_en: 'Parents are invited on Friday, 18 Dec at 9:00 AM.', body_sw: 'Wazazi mnakaribishwa Ijumaa, 18 Desemba saa 3:00 asubuhi.' },
+      { date: '10 Dec 2026', title_en: '2027 Early Enrollment Discount', title_sw: 'Punguzo la Usajili wa Mapema 2027', body_en: 'Sibling enrollments before 15 Jan 2027 receive 5% off tuition.', body_sw: 'Usajili wa ndugu kabla ya 15 Jan 2027 unapata punguzo la 5%.' }
+    ];
+
+    // ---------- SAFE HELPERS ----------
+    const t = (key) => (dict[currentLang] && dict[currentLang][key]) || key;
+    const formatTZS = (amount) => 'TZS ' + Number(amount || 0).toLocaleString('en-US');
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      if (!toast || !toastText) return;
+      toastText.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3200);
+    }
+
+    // ---------- LANGUAGE SWITCHER ----------
+    function setLanguage(lang) {
+      currentLang = lang === 'sw' ? 'sw' : 'en';
+      localStorage.setItem('pamoja_lang', currentLang);
+      document.documentElement.lang = currentLang;
+
+      document.querySelectorAll('.lang-en-btn').forEach(btn => {
+        btn.className = currentLang === 'en'
+          ? 'lang-en-btn px-2.5 py-0.5 rounded-full font-bold transition bg-amber-500 text-navy-950'
+          : 'lang-en-btn px-2.5 py-0.5 rounded-full font-bold transition text-white hover:text-amber-300';
+      });
+      document.querySelectorAll('.lang-sw-btn').forEach(btn => {
+        btn.className = currentLang === 'sw'
+          ? 'lang-sw-btn px-2.5 py-0.5 rounded-full font-bold transition bg-amber-500 text-navy-950'
+          : 'lang-sw-btn px-2.5 py-0.5 rounded-full font-bold transition text-white hover:text-amber-300';
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[currentLang] && dict[currentLang][key]) {
+          el.textContent = dict[currentLang][key];
+        }
+      });
+
+      updateLoginRoleUI();
+      renderEvents();
+      renderNews();
+      if (currentMode === 'portal' && portalLoggedIn) {
+        renderPortalDashboard();
+      }
+    }
+
+    // ---------- MODE & HASH ROUTING ----------
+    function switchMode(mode, anchorId) {
+      currentMode = mode === 'portal' ? 'portal' : 'website';
+      localStorage.setItem('pamoja_mode', currentMode);
+
+      const webEl = document.getElementById('mainWebsiteMode');
+      const portalEl = document.getElementById('portalMode');
+      if (!webEl || !portalEl) return;
+
+      if (currentMode === 'portal') {
+        webEl.classList.add('hidden');
+        portalEl.classList.remove('hidden');
+        window.location.hash = '#portal';
+        syncPortalView();
+      } else {
+        portalEl.classList.add('hidden');
+        webEl.classList.remove('hidden');
+        if (anchorId) {
+          window.location.hash = '#' + anchorId;
+          const target = document.getElementById(anchorId);
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        } else {
+          window.location.hash = '#home';
+        }
+      }
+    }
+
+    function openPortalMode(role) {
+      if (role === 'parent' || role === 'student') {
+        setLoginRole(role);
+      }
+      switchMode('portal');
+    }
+
+    window.addEventListener('hashchange', () => {
+      if (window.location.hash === '#portal') {
+        switchMode('portal');
+      } else if (currentMode === 'portal' && window.location.hash && window.location.hash !== '#portal') {
+        switchMode('website');
+      }
+    });
+
+    // ---------- MOBILE MENU ----------
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      if (menu) menu.classList.toggle('hidden');
+    }
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      if (menu) menu.classList.add('hidden');
+    }
+
+    // ---------- EVENTS & NEWS ----------
+    function filterEvents(cat) {
+      currentEventFilter = cat;
+      document.querySelectorAll('.event-filter-btn').forEach(btn => {
+        const isActive = btn.getAttribute('data-filter') === cat;
+        btn.className = isActive
+          ? 'event-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition'
+          : 'event-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+      });
+      renderEvents();
+    }
+
+    function renderEvents() {
+      const grid = document.getElementById('eventsGrid');
+      if (!grid) return;
+      const list = currentEventFilter === 'all' ? eventsData : eventsData.filter(e => e.category === currentEventFilter);
+      grid.innerHTML = list.map(ev => `
+        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex items-start gap-4">
+          <div class="bg-navy-900 text-white rounded-xl px-3 py-2 text-center min-w-[66px]">
+            <span class="block text-[11px] font-bold text-amber-400">${ev.date.split(' ')[1]}</span>
+            <span class="block text-lg font-extrabold leading-none">${ev.date.split(' ')[0]}</span>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">${t('filter_' + ev.category)}</span>
+            <h3 class="font-bold text-navy-900 mt-0.5">${currentLang === 'en' ? ev.title_en : ev.title_sw}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">${currentLang === 'en' ? ev.desc_en : ev.desc_sw}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderNews() {
+      const grid = document.getElementById('newsGrid');
+      if (!grid) return;
+      grid.innerHTML = newsData.map(item => `
+        <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-amber-600">${item.date}</span>
+            <h3 class="text-lg font-bold text-navy-900 mt-1.5">${currentLang === 'en' ? item.title_en : item.title_sw}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2">${currentLang === 'en' ? item.summary_en : item.summary_sw}</p>
+          </div>
+          <button type="button" onclick="openNewsModal(${item.id})" class="mt-4 inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-navy-900 hover:text-amber-600 transition self-start">
+            <span>${t('read_more')}</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </article>
+      `).join('');
+    }
+
+    function openNewsModal(id) {
+      const item = newsData.find(n => n.id === id);
+      if (!item) return;
+      openModal(`
+        <div class="p-6 space-y-3 overflow-y-auto">
+          <div class="flex items-start justify-between gap-4">
+            <h3 class="text-lg font-extrabold text-navy-900">${currentLang === 'en' ? item.title_en : item.title_sw}</h3>
+            <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
+          </div>
+          <p class="text-xs font-bold text-amber-600">${item.date}</p>
+          <p class="text-sm text-slate-600 leading-relaxed">${currentLang === 'en' ? item.body_en : item.body_sw}</p>
+          <div class="pt-2">
+            <button type="button" onclick="closeModal()" class="w-full py-2.5 rounded-xl bg-navy-900 text-white text-sm font-bold">${t('btn_close')}</button>
+          </div>
+        </div>
+      `);
+    }
+
+    // ---------- ADMISSIONS & QUICK PAYMENT FORMS ----------
+    const enrollmentForm = document.getElementById('enrollmentForm');
+    if (enrollmentForm) {
+      enrollmentForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const sName = document.getElementById('studentName').value.trim();
+        const sGrade = document.getElementById('studentGrade').value;
+        const box = document.getElementById('admSuccess');
+        if (box) {
+          box.textContent = currentLang === 'en'
+            ? `Application confirmed for ${sName} (${sGrade}). Admissions office at Mbezi St will follow up shortly.`
+            : `Maombi yamethibitishwa kwa ${sName} (${sGrade}). Ofisi ya udahili Mbezi St itawasiliana nawe hivi punde.`;
+          box.classList.remove('hidden');
+        }
+        e.target.reset();
+      });
+    }
+
+    const quickPayForm = document.getElementById('quickPayForm');
+    if (quickPayForm) {
+      quickPayForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const amount = Number(document.getElementById('quickPayAmount').value || 0);
+        const checkedMethod = document.querySelector('input[name="quickPayMethod"]:checked');
+        const method = checkedMethod ? checkedMethod.value : 'M-Pesa';
+        const box = document.getElementById('quickPaySuccess');
+        if (box) {
+          box.textContent = currentLang === 'en'
+            ? `Payment request initiated for ${formatTZS(amount)} via ${method}.`
+            : `Ombi la malipo la ${formatTZS(amount)} kupitia ${method} limetumwa.`;
+          box.classList.remove('hidden');
+        }
+      });
+    }
+
+    // ---------- LIGHTBOX ----------
+    function openLightbox(src, captionKey) {
+      openModal(`
+        <div class="p-4 sm:p-5 bg-navy-950 text-white space-y-3">
+          <div class="flex justify-end">
+            <button type="button" onclick="closeModal()" class="text-slate-300 hover:text-amber-400 text-2xl leading-none">&times;</button>
+          </div>
+          <img src="${src}" onerror="this.onerror=null;this.src='https://placehold.co/800x500/173866/fbbf24?text=Pamoja+Gallery';" alt="Student photo" class="w-full max-h-[65vh] object-contain rounded-xl bg-black" />
+          <p class="text-center text-sm font-semibold text-amber-300">${t(captionKey)}</p>
+        </div>
+      `);
+    }
+
+    // ---------- PORTAL LOGIN & DASHBOARD ----------
+    function setLoginRole(role) {
+      loginRole = role === 'student' ? 'student' : 'parent';
+      sessionStorage.setItem('pamoja_portal_role', loginRole);
+      updateLoginRoleUI();
+    }
+
+    function updateLoginRoleUI() {
+      const pTab = document.getElementById('roleParentTab');
+      const sTab = document.getElementById('roleStudentTab');
+      const heading = document.getElementById('loginHeading');
+      const creds = document.getElementById('demoCredsText');
+
+      if (pTab && sTab) {
+        if (loginRole === 'parent') {
+          pTab.className = 'flex-1 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-white text-navy-900 shadow-sm';
+          sTab.className = 'flex-1 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-600 hover:text-navy-900';
+        } else {
+          sTab.className = 'flex-1 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-white text-navy-900 shadow-sm';
+          pTab.className = 'flex-1 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-600 hover:text-navy-900';
+        }
+      }
+      if (heading) heading.textContent = loginRole === 'parent' ? t('login_parent_heading') : t('login_student_heading');
+      if (creds) creds.textContent = loginRole === 'parent' ? 'mzazi@pamoja.sc.tz / pamoja2026' : 'PMJ-2026-0412 / pamoja2026';
+    }
+
+    const portalLoginForm = document.getElementById('portalLoginForm');
+    if (portalLoginForm) {
+      portalLoginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const idVal = document.getElementById('loginIdentifier').value.trim();
+        const pwVal = document.getElementById('loginPassword').value.trim();
+        const errBox = document.getElementById('loginError');
+        if (!idVal || !pwVal) {
+          if (errBox) {
+            errBox.textContent = t('err_empty');
+            errBox.classList.remove('hidden');
+          }
+          return;
+        }
+        if (errBox) errBox.classList.add('hidden');
+        completePortalLogin();
+      });
+    }
+
+    function performDemoLogin() {
+      const idEl = document.getElementById('loginIdentifier');
+      const pwEl = document.getElementById('loginPassword');
+      const errBox = document.getElementById('loginError');
+      if (idEl) idEl.value = loginRole === 'parent' ? 'mzazi@pamoja.sc.tz' : 'PMJ-2026-0412';
+      if (pwEl) pwEl.value = 'pamoja2026';
+      if (errBox) errBox.classList.add('hidden');
+      completePortalLogin();
+    }
+
+    function completePortalLogin() {
+      portalLoggedIn = true;
+      sessionStorage.setItem('pamoja_portal_auth', 'true');
+      syncPortalView();
+    }
+
+    function logoutPortal() {
+      portalLoggedIn = false;
+      sessionStorage.removeItem('pamoja_portal_auth');
+      syncPortalView();
+      showToast(t('toast_logged_out'));
+    }
+
+    function syncPortalView() {
+      const loginView = document.getElementById('portalLoginView');
+      const dashView = document.getElementById('portalDashboardView');
+      const activeCtrls = document.getElementById('portalActiveControls');
+      const mobNav = document.getElementById('portalMobileNav');
+
+      if (!loginView || !dashView) return;
+
+      if (portalLoggedIn) {
+        loginView.classList.add('hidden');
+        dashView.classList.remove('hidden');
+        if (activeCtrls) activeCtrls.classList.remove('hidden');
+        if (mobNav) mobNav.classList.remove('hidden');
+        switchPortalTabView(currentPortalTab);
+      } else {
+        dashView.classList.add('hidden');
+        loginView.classList.remove('hidden');
+        if (activeCtrls) activeCtrls.classList.add('hidden');
+        if (mobNav) mobNav.classList.add('hidden');
+        updateLoginRoleUI();
+      }
+    }
+
+    function switchChild(childId) {
+      if (childrenData[childId]) {
+        currentChildId = childId;
+        renderPortalDashboard();
+      }
+    }
+
+    function switchPortalTabView(tabName) {
+      currentPortalTab = tabName;
+      document.querySelectorAll('.portal-nav-btn').forEach(btn => {
+        const active = btn.getAttribute('data-pview') === tabName;
+        btn.className = active
+          ? 'portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-bold transition bg-amber-500 text-navy-950 shadow-sm'
+          : 'portal-nav-btn flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition text-blue-100 hover:bg-white/10';
+      });
+      document.querySelectorAll('.pmob-btn').forEach(btn => {
+        const active = btn.getAttribute('data-pview') === tabName;
+        btn.className = active
+          ? 'pmob-btn flex flex-col items-center justify-center py-2.5 gap-1 text-navy-900 border-t-2 border-amber-500 bg-amber-50/50'
+          : 'pmob-btn flex flex-col items-center justify-center py-2.5 gap-1 text-slate-500';
+      });
+      renderPortalDashboard();
+    }
+
+    function getAverage(child, term) {
+      const list = child.grades[term] || [];
+      if (!list.length) return 0;
+      return Math.round(list.reduce((sum, item) => sum + item.score, 0) / list.length);
+    }
+
+    function getBalance(child) {
+      const billed = child.fees.tuition + child.fees.transport + child.fees.meals;
+      return Math.max(0, billed - child.fees.paid);
+    }
+
+    function renderPortalDashboard() {
+      const container = document.getElementById('portalMainContent');
+      const child = childrenData[currentChildId];
+      if (!container || !child) return;
+
+      const avg = getAverage(child, currentTerm);
+      const balance = getBalance(child);
+
+      if (currentPortalTab === 'overview') {
+        container.innerHTML = `
+          <div class="max-w-5xl mx-auto space-y-6 fade-in">
+            <div class="bg-gradient-to-r from-navy-900 to-navy-800 text-white rounded-3xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow">
+              <div>
+                <p class="text-xs font-bold text-amber-400 uppercase tracking-wider">${t('welcome_back')}</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">${child.name} <span class="text-blue-200 font-medium text-sm">• ${child.grade}</span></h2>
+                <p class="text-xs text-blue-100 mt-1">${child.studentId} • ${child.teacher}</p>
+              </div>
+              <button type="button" onclick="openPortalPaymentModal()" class="bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition self-start sm:self-center">
+                ${t('btn_make_payment')}
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <p class="text-xs font-semibold text-slate-500">${t('kpi_attendance')}</p>
+                <p class="text-2xl font-extrabold text-emerald-700 mt-1">${child.attendanceRate}%</p>
+              </div>
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <p class="text-xs font-semibold text-slate-500">${t('kpi_average')}</p>
+                <p class="text-2xl font-extrabold text-navy-900 mt-1">${avg}%</p>
+              </div>
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <p class="text-xs font-semibold text-slate-500">${t('kpi_balance')}</p>
+                <p class="text-base sm:text-xl font-extrabold ${balance === 0 ? 'text-emerald-700' : 'text-amber-600'} mt-1">${formatTZS(balance)}</p>
+              </div>
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                <p class="text-xs font-semibold text-slate-500">${t('kpi_events')}</p>
+                <p class="text-2xl font-extrabold text-navy-900 mt-1">${child.upcomingEvents}</p>
+              </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-6">
+              <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-2.5">
+                <h3 class="font-extrabold text-navy-900 text-sm">${t('quick_actions')}</h3>
+                <button type="button" onclick="openPortalPaymentModal()" class="w-full text-left px-4 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 font-bold text-xs sm:text-sm text-navy-900 transition">${t('qa_pay')}</button>
+                <button type="button" onclick="openReportCardModal()" class="w-full text-left px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 font-bold text-xs sm:text-sm text-navy-900 transition">${t('qa_report')}</button>
+                <button type="button" onclick="switchPortalTabView('messages')" class="w-full text-left px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 font-bold text-xs sm:text-sm text-navy-900 transition">${t('qa_message')}</button>
+                <button type="button" onclick="openA11yModal()" class="w-full text-left px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 font-bold text-xs sm:text-sm text-navy-900 transition">${t('qa_profile')}</button>
+              </div>
+
+              <div class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
+                <h3 class="font-extrabold text-navy-900 text-sm">${t('recent_announcements')}</h3>
+                ${noticesData.map(n => `
+                  <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="font-bold text-xs sm:text-sm text-navy-900">${currentLang === 'en' ? n.title_en : n.title_sw}</span>
+                      <span class="text-[11px] font-bold text-amber-600 shrink-0">${n.date}</span>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-1">${currentLang === 'en' ? n.body_en : n.body_sw}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (currentPortalTab === 'academics') {
+        const rows = child.grades[currentTerm] || [];
+        container.innerHTML = `
+          <div class="max-w-5xl mx-auto space-y-6 fade-in">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 class="text-2xl font-extrabold text-navy-900">${t('acad_title')}</h2>
+                <p class="text-xs sm:text-sm text-slate-500">${child.name} • ${child.grade}</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <select onchange="currentTerm=this.value; renderPortalDashboard();" class="bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-navy-900">
+                  <option value="term1" ${currentTerm === 'term1' ? 'selected' : ''}>${t('term1')}</option>
+                  <option value="term2" ${currentTerm === 'term2' ? 'selected' : ''}>${t('term2')}</option>
+                </select>
+                <button type="button" onclick="openReportCardModal()" class="bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow transition">
+                  <i class="fa-solid fa-print mr-1.5 text-amber-400"></i>${t('btn_print_report')}
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
+              <table class="w-full text-xs sm:text-sm text-left">
+                <thead class="bg-navy-900 text-white text-xs uppercase">
+                  <tr>
+                    <th class="px-4 py-3">${t('th_subject')}</th>
+                    <th class="px-4 py-3">${t('th_score')}</th>
+                    <th class="px-4 py-3">${t('th_grade')}</th>
+                    <th class="px-4 py-3">${t('th_remarks')}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${rows.map(r => `
+                    <tr class="hover:bg-slate-50">
+                      <td class="px-4 py-3 font-bold text-navy-900">${currentLang === 'en' ? r.subject_en : r.subject_sw}</td>
+                      <td class="px-4 py-3 font-semibold">${r.score}%</td>
+                      <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">${r.grade}</span></td>
+                      <td class="px-4 py-3 text-slate-600">${currentLang === 'en' ? r.rem_en : r.rem_sw}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else if (currentPortalTab === 'attendance') {
+        container.innerHTML = `
+          <div class="max-w-5xl mx-auto space-y-6 fade-in">
+            <h2 class="text-2xl font-extrabold text-navy-900">${t('attend_title')} — ${child.name}</h2>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm text-center">
+                <p class="text-xs font-bold text-slate-500">${t('present')}</p>
+                <p class="text-2xl sm:text-3xl font-extrabold text-emerald-700 mt-1">${child.presentDays}</p>
+              </div>
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm text-center">
+                <p class="text-xs font-bold text-slate-500">${t('absent')}</p>
+                <p class="text-2xl sm:text-3xl font-extrabold text-red-600 mt-1">${child.absentDays}</p>
+              </div>
+              <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm text-center">
+                <p class="text-xs font-bold text-slate-500">${t('late')}</p>
+                <p class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-1">${child.lateDays}</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
+              <div class="px-5 py-3.5 border-b border-slate-200 font-extrabold text-navy-900 text-sm">${t('recent_log')}</div>
+              <table class="w-full text-xs sm:text-sm text-left">
+                <thead class="bg-slate-50 text-xs uppercase text-slate-600">
+                  <tr>
+                    <th class="px-4 py-3">${t('th_date')}</th>
+                    <th class="px-4 py-3">${t('th_status')}</th>
+                    <th class="px-4 py-3">${t('th_note')}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${child.attendanceLog.map(row => `
+                    <tr>
+                      <td class="px-4 py-3 font-semibold">${row.date}</td>
+                      <td class="px-4 py-3">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${row.status === 'Present' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                          ${row.status === 'Present' ? t('present') : t('late')}
+                        </span>
+                      </td>
+                      <td class="px-4 py-3 text-slate-600">${currentLang === 'en' ? row.note_en : row.note_sw}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else if (currentPortalTab === 'fees') {
+        const billed = child.fees.tuition + child.fees.transport + child.fees.meals;
+        container.innerHTML = `
+          <div class="max-w-5xl mx-auto space-y-6 fade-in">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <h2 class="text-2xl font-extrabold text-navy-900">${t('fees_title')} — ${child.name}</h2>
+              <button type="button" onclick="openPortalPaymentModal()" class="bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition">
+                ${t('btn_make_payment')}
+              </button>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-2.5 text-xs sm:text-sm">
+                <div class="flex justify-between"><span>${t('fee_tuition')}</span><span class="font-bold">${formatTZS(child.fees.tuition)}</span></div>
+                <div class="flex justify-between"><span>${t('fee_transport')}</span><span class="font-bold">${formatTZS(child.fees.transport)}</span></div>
+                <div class="flex justify-between"><span>${t('fee_meals')}</span><span class="font-bold">${formatTZS(child.fees.meals)}</span></div>
+                <div class="pt-2.5 border-t border-slate-200 flex justify-between font-extrabold text-navy-900"><span>${t('fee_total')}</span><span>${formatTZS(billed)}</span></div>
+              </div>
+              <div class="bg-navy-900 text-white rounded-2xl p-5 shadow flex flex-col justify-between">
+                <div>
+                  <p class="text-xs text-blue-200 font-semibold">${t('fee_paid')}</p>
+                  <p class="text-lg font-bold mt-0.5">${formatTZS(child.fees.paid)}</p>
+                </div>
+                <div class="pt-3 border-t border-white/15 mt-3">
+                  <p class="text-xs text-amber-400 font-semibold">${t('fee_balance')}</p>
+                  <p class="text-2xl sm:text-3xl font-extrabold mt-0.5">${formatTZS(balance)}</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
+              <div class="px-5 py-3.5 border-b border-slate-200 font-extrabold text-navy-900 text-sm">${t('payment_history')}</div>
+              <table class="w-full text-xs sm:text-sm text-left">
+                <thead class="bg-slate-50 text-xs uppercase text-slate-600">
+                  <tr>
+                    <th class="px-4 py-3">${t('th_ref')}</th>
+                    <th class="px-4 py-3">${t('th_date')}</th>
+                    <th class="px-4 py-3">${t('th_method')}</th>
+                    <th class="px-4 py-3">${t('th_amount')}</th>
+                    <th class="px-4 py-3">${t('th_action')}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${child.payments.map((p, idx) => `
+                    <tr>
+                      <td class="px-4 py-3 font-mono font-bold text-navy-900">${p.ref}</td>
+                      <td class="px-4 py-3">${p.date}</td>
+                      <td class="px-4 py-3">${p.method}</td>
+                      <td class="px-4 py-3 font-bold">${formatTZS(p.amount)}</td>
+                      <td class="px-4 py-3">
+                        <button type="button" onclick="openReceiptModal(${idx})" class="text-xs font-bold text-navy-800 hover:text-amber-600 underline">${t('btn_view_receipt')}</button>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else if (currentPortalTab === 'messages') {
+        container.innerHTML = `
+          <div class="max-w-5xl mx-auto space-y-6 fade-in">
+            <h2 class="text-2xl font-extrabold text-navy-900">${t('messages_title')}</h2>
+            <div class="grid lg:grid-cols-3 gap-6">
+              <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col overflow-hidden">
+                <div class="px-5 py-3 bg-navy-900 text-white font-bold text-xs sm:text-sm">${t('chat_with')}: ${child.teacher}</div>
+                <div class="p-4 space-y-3 flex-1 max-h-72 overflow-y-auto bg-slate-50 text-xs sm:text-sm">
+                  ${child.messages.map(m => `
+                    <div class="flex ${m.from === 'parent' ? 'justify-end' : 'justify-start'}">
+                      <div class="max-w-[82%] rounded-2xl px-4 py-2.5 shadow-sm ${m.from === 'parent' ? 'bg-navy-900 text-white rounded-br-none' : 'bg-white border border-slate-200 text-slate-800 rounded-bl-none'}">
+                        <p>${m.text ? m.text : (currentLang === 'en' ? m.text_en : m.text_sw)}</p>
+                        <span class="block text-[10px] opacity-70 mt-1 text-right">${m.time}</span>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+                <form onsubmit="sendTeacherMsg(event)" class="p-3 bg-white border-t border-slate-200 flex gap-2">
+                  <input id="teacherMsgInput" type="text" required placeholder="${t('chat_placeholder')}" class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+                  <button type="submit" class="bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition">${t('btn_send')}</button>
+                </form>
+              </div>
+
+              <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
+                <h3 class="font-extrabold text-navy-900 text-sm">${t('official_notices')}</h3>
+                ${noticesData.map(n => `
+                  <div class="p-3.5 rounded-xl bg-amber-50/60 border border-amber-200">
+                    <div class="font-bold text-xs text-navy-900">${currentLang === 'en' ? n.title_en : n.title_sw}</div>
+                    <p class="text-xs text-slate-600 mt-1">${currentLang === 'en' ? n.body_en : n.body_sw}</p>
+                    <div class="text-[10px] text-amber-700 font-bold mt-1.5">${n.date}</div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (currentPortalTab === 'profile') {
+        container.innerHTML = `
+          <div class="max-w-4xl mx-auto space-y-6 fade-in">
+            <h2 class="text-2xl font-extrabold text-navy-900">${t('profile_title')}</h2>
+            <div class="grid md:grid-cols-2 gap-6 text-xs sm:text-sm">
+              <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-2">
+                <h3 class="font-extrabold text-navy-900 mb-2">${t('parent_info')}</h3>
+                <p><strong>Name:</strong> John Mushi</p>
+                <p><strong>Email:</strong> mzazi@pamoja.sc.tz</p>
+                <p><strong>Phone:</strong> +255 754 123 456</p>
+                <p><strong>Location:</strong> Mbezi St, Dar es Salaam</p>
+              </div>
+              <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-2">
+                <h3 class="font-extrabold text-navy-900 mb-2">${t('student_info')}</h3>
+                <p><strong>Name:</strong> ${child.name}</p>
+                <p><strong>ID:</strong> ${child.studentId}</p>
+                <p><strong>Class:</strong> ${child.grade}</p>
+                <p><strong>Teacher:</strong> ${child.teacher}</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center justify-between">
+              <span class="text-sm font-bold text-navy-900">${t('accessibility_settings')}</span>
+              <button type="button" onclick="openA11yModal()" class="bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold px-4 py-2 rounded-xl transition">${t('a11y_btn')}</button>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function sendTeacherMsg(e) {
+      e.preventDefault();
+      const input = document.getElementById('teacherMsgInput');
+      if (!input) return;
+      const text = input.value.trim();
+      if (!text) return;
+      const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      childrenData[currentChildId].messages.push({ from: 'parent', text, time });
+      input.value = '';
+      showToast(t('toast_msg'));
+      renderPortalDashboard();
+    }
+
+    // ---------- PORTAL PAYMENT, RECEIPT & REPORT CARD MODALS ----------
+    function openPortalPaymentModal() {
+      const child = childrenData[currentChildId];
+      const bal = getBalance(child);
+      openModal(`
+        <div class="p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-navy-900">${t('pay_modal_title')}</h3>
+            <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
+          </div>
+          <p class="text-xs text-slate-600">${child.name} • ${t('fee_balance')}: <strong class="text-amber-600">${formatTZS(bal)}</strong></p>
+          <form onsubmit="processPortalPayment(event)" class="space-y-4">
+            <div>
+              <label for="portalPayAmt" class="block text-xs font-bold text-slate-700 mb-1">${t('pay_amount_lbl')}</label>
+              <input id="portalPayAmt" type="number" min="1000" value="${Math.min(bal || 50000, 100000)}" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+            </div>
+            <div>
+              <label for="portalPayMethod" class="block text-xs font-bold text-slate-700 mb-1">${t('pay_method_lbl')}</label>
+              <select id="portalPayMethod" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-navy-800 focus:outline-none">
+                <option value="M-Pesa">M-Pesa</option>
+                <option value="Mixx by Yas">Mixx by Yas</option>
+                <option value="Airtel Money">Airtel Money</option>
+                <option value="Card">Visa / Mastercard</option>
+              </select>
+            </div>
+            <div>
+              <label for="portalPayRef" class="block text-xs font-bold text-slate-700 mb-1">${t('pay_phone_lbl')}</label>
+              <input id="portalPayRef" type="text" required placeholder="07XX XXX XXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-navy-800 focus:outline-none" />
+            </div>
+            <div class="flex gap-2 pt-2">
+              <button type="button" onclick="closeModal()" class="flex-1 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-slate-700">${t('btn_close')}</button>
+              <button type="submit" class="flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs sm:text-sm font-bold">${t('btn_confirm_pay')}</button>
+            </div>
+          </form>
+        </div>
+      `);
+    }
+
+    function processPortalPayment(e) {
+      e.preventDefault();
+      const child = childrenData[currentChildId];
+      const amount = Number(document.getElementById('portalPayAmt').value || 0);
+      const method = document.getElementById('portalPayMethod').value;
+      if (amount <= 0) return;
+      const ref = 'RCT-2026-' + Math.floor(300 + Math.random() * 699);
+      const date = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+      child.fees.paid += amount;
+      child.payments.unshift({ ref, date, method, amount });
+      closeModal();
+      showToast(t('toast_paid'));
+      switchPortalTabView('fees');
+    }
+
+    function openReceiptModal(index) {
+      const child = childrenData[currentChildId];
+      const p = child.payments[index];
+      if (!p) return;
+      openModal(`
+        <div id="printableArea" class="p-6 space-y-4">
+          <div class="text-center border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-extrabold text-navy-900">Pamoja Nursery & Primary School</h3>
+            <p class="text-xs text-slate-500">Mbezi St, Dar es Salaam</p>
+          </div>
+          <div class="space-y-2 text-xs sm:text-sm">
+            <div class="flex justify-between"><span class="text-slate-500">${t('th_ref')}:</span><span class="font-mono font-bold">${p.ref}</span></div>
+            <div class="flex justify-between"><span class="text-slate-500">${t('th_date')}:</span><span class="font-semibold">${p.date}</span></div>
+            <div class="flex justify-between"><span class="text-slate-500">${t('student_info')}:</span><span class="font-semibold">${child.name} (${child.grade})</span></div>
+            <div class="flex justify-between"><span class="text-slate-500">${t('th_method')}:</span><span class="font-semibold">${p.method}</span></div>
+            <div class="flex justify-between pt-2 border-t border-slate-200 text-base font-extrabold text-navy-900"><span>${t('th_amount')}:</span><span>${formatTZS(p.amount)}</span></div>
+          </div>
+          <div class="flex gap-2 pt-3 no-print">
+            <button type="button" onclick="window.print()" class="flex-1 py-2.5 rounded-xl bg-navy-900 text-white text-xs sm:text-sm font-bold">${t('btn_print')}</button>
+            <button type="button" onclick="closeModal()" class="flex-1 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold">${t('btn_close')}</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function openReportCardModal() {
+      const child = childrenData[currentChildId];
+      const rows = child.grades[currentTerm] || [];
+      const avg = getAverage(child, currentTerm);
+      openModal(`
+        <div id="printableArea" class="p-6 space-y-4 overflow-y-auto">
+          <div class="text-center border-b border-slate-200 pb-3">
+            <h3 class="text-lg font-extrabold text-navy-900">Pamoja Nursery & Primary School</h3>
+            <p class="text-xs text-slate-500">${t(currentTerm)} • ${child.name} (${child.grade})</p>
+          </div>
+          <table class="w-full text-xs text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-300 text-navy-900">
+                <th class="py-2">${t('th_subject')}</th>
+                <th class="py-2">${t('th_score')}</th>
+                <th class="py-2">${t('th_grade')}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              ${rows.map(r => `
+                <tr>
+                  <td class="py-2 font-semibold">${currentLang === 'en' ? r.subject_en : r.subject_sw}</td>
+                  <td class="py-2">${r.score}%</td>
+                  <td class="py-2 font-bold">${r.grade}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+          <div class="p-3 rounded-xl bg-navy-50 text-xs sm:text-sm font-extrabold text-navy-900 flex justify-between">
+            <span>${t('kpi_average')}</span>
+            <span>${avg}%</span>
+          </div>
+          <div class="flex gap-2 no-print">
+            <button type="button" onclick="window.print()" class="flex-1 py-2.5 rounded-xl bg-navy-900 text-white text-xs sm:text-sm font-bold">${t('btn_print')}</button>
+            <button type="button" onclick="closeModal()" class="flex-1 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold">${t('btn_close')}</button>
+          </div>
+        </div>
+      `);
+    }
+
+    // ---------- 2. ADA ACCESSIBILITY MODAL ----------
+    function openA11yModal() {
+      const hasLarge = document.body.classList.contains('a11y-large-text');
+      const hasContrast = document.body.classList.contains('a11y-high-contrast');
+      const hasUnderline = document.body.classList.contains('a11y-underline-links');
+      const hasSpacing = document.body.classList.contains('a11y-reading-spacing');
+
+      openModal(`
+        <div class="p-6 space-y-3">
+          <div class="flex items-center justify-between mb-1">
+            <h3 class="text-lg font-extrabold text-navy-900">${t('a11y_modal_title')}</h3>
+            <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-xs sm:text-sm font-semibold">${t('a11y_large_text')}</span>
+            <button type="button" onclick="toggleA11yClass('a11y-large-text')" class="px-3.5 py-1 rounded-full text-xs font-bold ${hasLarge ? 'bg-navy-900 text-white' : 'bg-slate-200 text-slate-700'}">${hasLarge ? t('lbl_on') : t('lbl_off')}</button>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-xs sm:text-sm font-semibold">${t('a11y_contrast')}</span>
+            <button type="button" onclick="toggleA11yClass('a11y-high-contrast')" class="px-3.5 py-1 rounded-full text-xs font-bold ${hasContrast ? 'bg-navy-900 text-white' : 'bg-slate-200 text-slate-700'}">${hasContrast ? t('lbl_on') : t('lbl_off')}</button>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-xs sm:text-sm font-semibold">${t('a11y_underline')}</span>
+            <button type="button" onclick="toggleA11yClass('a11y-underline-links')" class="px-3.5 py-1 rounded-full text-xs font-bold ${hasUnderline ? 'bg-navy-900 text-white' : 'bg-slate-200 text-slate-700'}">${hasUnderline ? t('lbl_on') : t('lbl_off')}</button>
+          </div>
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-xs sm:text-sm font-semibold">${t('a11y_spacing')}</span>
+            <button type="button" onclick="toggleA11yClass('a11y-reading-spacing')" class="px-3.5 py-1 rounded-full text-xs font-bold ${hasSpacing ? 'bg-navy-900 text-white' : 'bg-slate-200 text-slate-700'}">${hasSpacing ? t('lbl_on') : t('lbl_off')}</button>
+          </div>
+          <button type="button" onclick="resetA11yClasses()" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs sm:text-sm font-bold text-slate-700 mt-2">${t('a11y_reset')}</button>
+        </div>
+      `);
+    }
+
+    function toggleA11yClass(cls) {
+      document.body.classList.toggle(cls);
+      openA11yModal();
+    }
+
+    function resetA11yClasses() {
+      document.body.classList.remove('a11y-large-text', 'a11y-high-contrast', 'a11y-underline-links', 'a11y-reading-spacing');
+      openA11yModal();
+    }
+
+    // ---------- MODAL CLOSE (BUTTON, BACKDROP, ESC) ----------
+    function openModal(innerHtml) {
+      const overlay = document.getElementById('modalOverlay');
+      const box = document.getElementById('modalBox');
+      if (!overlay || !box) return;
+      box.innerHTML = innerHtml;
+      overlay.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      const overlay = document.getElementById('modalOverlay');
+      if (overlay) overlay.classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+        toggleChat(false);
+      }
+    });
+
+    // ---------- 8. BILINGUAL AI CHAT ASSISTANT ----------
+    function toggleChat(forceState) {
+      const win = document.getElementById('chatWindow');
+      if (!win) return;
+      if (typeof forceState === 'boolean') {
+        win.classList.toggle('hidden', !forceState);
+      } else {
+        win.classList.toggle('hidden');
+      }
+    }
+
+    function sendChatMessage(e) {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      const msgs = document.getElementById('chatMessages');
+      if (!input || !msgs) return;
+      const text = input.value.trim();
+      if (!text) return;
+
+      msgs.innerHTML += `<div class="bg-navy-900 text-white rounded-2xl rounded-tr-none p-2.5 ml-8">${text}</div>`;
+      input.value = '';
+
+      const q = text.toLowerCase();
+      let reply = currentLang === 'en'
+        ? 'Welcome to Pamoja Nursery & Primary School (Mbezi St, Dar es Salaam). You can apply online, pay fees, or open the Parent Portal.'
+        : 'Karibu Pamoja Nursery & Primary School (Mbezi St, Dar es Salaam). Unaweza kutuma maombi, kulipa ada, au kufungua Tovuti ya Wazazi.';
+
+      if (q.includes('portal') || q.includes('parent') || q.includes('mzazi') || q.includes('grade') || q.includes('matokeo')) {
+        reply = currentLang === 'en'
+          ? 'Click "Parent Portal" in the header to sign in or use One-Click Demo Login.'
+          : 'Bofya "Tovuti ya Wazazi" juu ili kuingia au kutumia Ingia Haraka (Demo).';
+      } else if (q.includes('fee') || q.includes('ada') || q.includes('pay') || q.includes('lipa')) {
+        reply = currentLang === 'en'
+          ? 'Fees can be paid via M-Pesa, Mixx by Yas, Airtel Money, or Card.'
+          : 'Ada inaweza kulipwa kupitia M-Pesa, Mixx by Yas, Airtel Money, au Kadi.';
+      } else if (q.includes('where') || q.includes('location') || q.includes('wapi') || q.includes('mbezi') || q.includes('map')) {
+        reply = currentLang === 'en'
+          ? 'We are on Mbezi St, Dar es Salaam. Use the Google Maps link in the footer for directions.'
+          : 'Tupo Mbezi St, Dar es Salaam. Tumia kiungo cha Google Maps chini ya ukurasa kupata maelekezo.';
+      }
+
+      setTimeout(() => {
+        msgs.innerHTML += `<div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-2.5 mr-6 shadow-sm text-slate-700">${reply}</div>`;
+        msgs.scrollTop = msgs.scrollHeight;
+      }, 250);
+    }
+
+    // ---------- INITIALIZATION ----------
+    setLanguage(currentLang);
+    if (window.location.hash === '#portal' || currentMode === 'portal') {
+      switchMode('portal');
+    } else {
+      switchMode('website');
+    }
+  </script>
+</body>
+</html>
+```
